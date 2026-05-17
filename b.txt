@@ -1,1 +1,2 @@
 This is feature b test file.
+Updated in feature-b branch.
