@@ -1,3 +1,4 @@
 This is feature b test file.
 Updated in feature-b branch.
 First commit for rebase test.
+Second commit for rebase test.
